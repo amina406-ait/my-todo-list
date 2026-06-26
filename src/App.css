@@ -1,0 +1,112 @@
+body{
+  background-color: #000000;
+}
+.todo-app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  background-color: #feffff;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+/* تنسيق الكارد (البطاقة) التي ستحتوي المهام */
+
+
+/* تعديل الـ Input ليظهر بشكل جيد داخل الكارد */
+.task-input {
+  width: 70%;
+  padding: 12px;
+  border: 2px solid #000000;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.task-input:focus {
+  border-color: #380127;
+}
+
+/* تنسيق زر الإضافة */
+.add-button {
+  padding: 12px 20px;
+  background-color: #d40075;
+  color: rgb(255, 255, 255);
+  border: none;
+  border-radius: 8px;
+  margin-left: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* تنسيق القائمة لجعل المهام مرتبة تحت بعضها */
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+  width: 100%;
+}
+
+/* تنسيق عناصر القائمة (المهام نفسها) */
+li {
+  display: flex;
+  justify-content: space-between; /* هذا يضع النص في جهة والزر في الجهة الأخرى */
+  align-items: center;
+  padding: 10px 15px;
+  background: #ffffff;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  border-left: 5px solid #d4009f;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);}
+li:hover{
+  background-color: #cecdcd;
+  cursor: pointer;
+    transition: background-color 0.3s ease ;
+
+}
+h1{
+  /* 1. حجم الخط ونوعه (خط سميك وحديث) */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 4rem; /* حجم كبير كما في الصورة */
+  font-weight: bold;
+  text-align: center;
+  margin-top: 50px;
+  margin-bottom: 30px;
+  text-transform: capitalize;
+  
+  /* 2. التدرج اللوني (من البرتقالي إلى الوردي) */
+  background: linear-gradient(to right, #ff9e7d, #ff5e91);
+  -webkit-background-clip: text; /* يجعل التدرج على النص فقط */
+  -webkit-text-fill-color: transparent; /* يجعل لون الخط الشفاف لإظهار التدرج خلفه */
+  
+  /* 3. تأثير التوهج (النيون) */
+  filter: drop-shadow(0 0 10px rgba(255, 158, 125, 0.5)) /* توهج برتقالي خفيف */
+          drop-shadow(0 0 20px rgba(255, 94, 145, 0.3)); /* توهج وردي أوسع */
+  
+  /* إضافة انيميشن خفيف (اختياري) ليزيد الجاذبية */
+  animation: glow-pulsate 1s ease-out;
+}
+
+/* الأنيماشين لتأثير التوهج النبضي عند التحميل */
+@keyframes glow-pulsate {
+  0% { filter: drop-shadow(0 0 5px rgba(255, 158, 125, 0)); }
+  100% { filter: drop-shadow(0 0 10px rgba(255, 158, 125, 0.5)) 
+                 drop-shadow(0 0 20px rgba(255, 94, 145, 0.3)); }
+}
+.delete-btn {
+  background-color: #686767; /* لون أحمر جذاب */
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: background 0.3s;
+}
+
+.delete-btn:hover {
+  background-color: #000000; /* لون أحمر داكن عند مرور الماوس */
+}
+
+
